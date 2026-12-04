@@ -1,7 +1,7 @@
 # Static ffmpeg and ffprobe for the target architecture: a full build (x264,
 # x265, LAME, Opus, SVT-AV1, ...) without shared libraries, so it runs on a
 # distroless base. Keep the version in step with what mediator is tested with.
-FROM mwader/static-ffmpeg:9.0.2-1 AS ffmpeg
+FROM mwader/static-ffmpeg:9.1 AS ffmpeg
 
 # Cross-compile on the build machine's own architecture: Go needs no emulation
 # to produce a static binary for another one.
